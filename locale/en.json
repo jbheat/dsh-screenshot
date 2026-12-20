@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Screenshot to chat",
+    "description": "Adds a scissors Screenshot button to the chat composer toolbar. Clicking it freezes the virtual desktop in a separate native selection overlay; drag to choose a region, then annotate it with rectangles, ellipses, lines, arrows and a pen, choosing from 7 colours and 4 stroke widths, with undo/redo, clear and reselect. Press Enter or click Add to composer to bake the shapes into the cropped PNG attachment for the current draft and copy the same PNG to the Windows clipboard. Esc, right-click or Cancel dismisses the selection without changing the clipboard. The chevron beside the scissors opens a remembered option, Hide DeepSeek Harness while capturing: the overlay covers the current frame, briefly moves the Harness window out of view to read the background behind it, then restores it underneath. Capture runs locally; pixels are uploaded only when the message is sent. Windows desktop app only. Verified on a single 2560×1440 @100% display; multiple displays and mixed DPI are untested. Text, numbered badges, mosaic, stickers and a global hotkey are not included."
+  }
+}

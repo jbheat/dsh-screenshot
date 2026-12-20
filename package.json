@@ -1,0 +1,62 @@
+{
+  "name": "@jbheat/dsh-screenshot",
+  "version": "1.3.0",
+  "description": "Adds a Windows screenshot button to the chat composer: select a region on a native overlay, add shape annotations, attach the PNG to the draft and copy it to the clipboard.",
+  "type": "module",
+  "license": "MIT",
+  "author": "jbheat",
+  "homepage": "https://github.com/jbheat/dsh-screenshot#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jbheat/dsh-screenshot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jbheat/dsh-screenshot/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "screenshot",
+    "screen-capture",
+    "annotation",
+    "clipboard",
+    "windows"
+  ],
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "overlay.exe",
+    "overlay.cs",
+    "cordis.patch.yml",
+    "icon.svg",
+    "assets",
+    "locale/*.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

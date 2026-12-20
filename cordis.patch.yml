@@ -1,0 +1,6 @@
+# Layer for the Screenshot-to-chat bundle: one Host plugin owns the local
+# screen-capture route; its Client module adds the composer button, and the
+# bundled native helper renders the selection overlay and annotation toolbar.
+- insert:
+    - id: dsh-screenshot
+      name: '@jbheat/dsh-screenshot'
