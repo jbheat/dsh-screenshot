@@ -1,16 +1,31 @@
-MIT License
+MIT Non-Commercial License (MIT-NC)
 
 Copyright (c) 2026 jbheat
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This license is based on the MIT License but adds a non-commercial
+restriction. It is not an OSI-approved open source license.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, merge, publish, and distribute copies of the Software, subject
+to the following conditions:
+
+1. Non-Commercial Use Only.
+   The Software may not be used, in whole or in part, for any commercial
+   purpose. "Commercial purpose" means any use intended for or directed toward
+   commercial advantage or monetary compensation, including (without
+   limitation) selling, licensing, or renting the Software; offering the
+   Software as part of a paid or ad-supported product or service; or using the
+   Software in the operation of a business for commercial gain. Commercial use
+   requires the prior written permission of the copyright holder.
+
+2. Attribution.
+   The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+3. No Sale or Sublicensing.
+   The Software may not be sold or sublicensed, in whole or in part, without
+   the prior written permission of the copyright holder.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

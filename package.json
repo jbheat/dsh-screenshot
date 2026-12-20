@@ -3,7 +3,7 @@
   "version": "1.3.0",
   "description": "Adds a Windows screenshot button to the chat composer: select a region on a native overlay, add shape annotations, attach the PNG to the draft and copy it to the clipboard.",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "jbheat",
   "homepage": "https://github.com/jbheat/dsh-screenshot#readme",
   "repository": {
