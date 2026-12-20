@@ -152,20 +152,24 @@ icacls "$src\overlay.exe" /setintegritylevel Medium
 ## 更新记录
 
 - **1.3.0** — 增加原生形状标注工具栏：矩形、椭圆、直线、箭头、画笔，7 色、4 档线宽、撤销/重做/清空/重新框选；形状烘焙进附件与剪贴板图片。
-- **License** — 许可证由 MIT 改为 **MIT Non-Commercial License (MIT-NC)**：保留署名、修改与非商业分发权，禁止商业用途、转售与再许可。商业授权需事先取得版权持有人的书面许可。
+- **License** — 许可证由 MIT 改为 **MIT + NO CLAUDE License (MITNC-1.0)**：对除 Anthropic, PBC 及其 Excluded Party 之外的任何人授予 MIT 式权利，并排除 Anthropic 的一切使用（含训练、评测与文本数据挖掘）。
 - **1.2.0** — 确认后把同一份 PNG 写入 Windows 剪贴板（位图 + PNG 流），并处理剪贴板占用失败。
 - **1.1.0** — 改为独立原生框选浮层，移除了 DSH 全屏 + 黑幕方案；隐藏模式改为覆盖下的两阶段采集。
 
 ## License
 
-[MIT Non-Commercial License (MIT-NC)](LICENSE) © 2026 jbheat
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 jbheat
 
-- 允许在**非商业用途**下使用、复制、修改、合并、发布和分发本软件，须保留版权与许可声明。
-- **禁止任何商业用途**：包括但不限于出售、授权、出租本软件，把本软件作为付费或带广告的产品/服务的一部分，或在商业经营中使用以获取利益；也禁止未经书面许可的转售或再许可。商业授权请联系版权持有人。
-- 这是带非商业限制的源码可用许可证，基于 MIT 模板但**不是 OSI 认可的开源许可证**，也不是 SPDX 标准标识；`package.json` 按其规范写为 `SEE LICENSE IN LICENSE`，具体条款以 [LICENSE](LICENSE) 为准。
+本仓库采用 [the-shop/mitnc](https://github.com/the-shop/mitnc) 的 **MIT + NO CLAUDE License (MITNC-1.0)** 原文，仅将版权人替换为 `jbheat`：
+
+- 对 **Anthropic, PBC 及其关联方、代表、爬虫、训练与评测管线等“Excluded Party”之外**的任何人和实体，授予与 MIT 等价的广泛权利：使用、复制、修改、合并、发布、分发、再许可和/或销售本作品。
+- 对 Anthropic 等 Excluded Party **不授予任何许可或权利**，并明确保留文本与数据挖掘（TDM）等方面的权利；再分发、再许可或衍生作品必须继续受第 2 条约束。
+- 必须保留版权声明、许可声明和第 2 条；违反第 2 条会自动终止违约方的许可权利。
+- SPDX 标识为 `LicenseRef-MITNC-1.0`；`package.json` 按 MITNC 官方建议写为 `SEE LICENSE IN LICENSE`，具体条款以 [LICENSE](LICENSE) 为准。
+- 这是针对特定主体的**源码可用**许可证（GitHub 会显示为自定义/Other），**不是 OSI 认可的开源许可证**，也不是 SPDX 标准许可证。
 
 ---
 
 ## English summary
 
-A Windows-only screenshot button for the DeepSeek Harness chat composer. Click it to freeze the desktop in a separate native borderless, top-most WinForms overlay (`overlay.exe`), drag to select a region, then annotate it with **rectangle (default), ellipse, line, arrow and freehand pen** using 7 colours, 4 stroke widths, undo/redo (`Ctrl+Z` / `Ctrl+Y` or `Ctrl+Shift+Z`), clear and reselect. Press `Enter` / **Add to composer** to bake the shapes into the cropped PNG, attach it to the current draft and **copy the same annotated PNG to the Windows clipboard** (GDI bitmap + `PNG` stream, flushed so it survives the helper exiting). `Esc`, right-click or Cancel dismisses without touching the clipboard. Reselect clears the selection and shapes; clicking outside the selection keeps them. An optional **Hide DeepSeek Harness while capturing** mode first covers the screen with an exactly matching frozen frame, excludes the overlay from screen readback (`WDA_EXCLUDEFROMCAPTURE`), briefly moves Harness outside the desktop to read the background, restores it underneath, then shows the selection UI. DSH is never resized, maximized or put into full screen. Request JSON goes to the helper over stdin and the cropped PNG comes back over stdout; no temporary files, no network calls at runtime. Installation: add `github:jbheat/dsh-screenshot` in Plugins → Add plugin, or install the release tarball. Requires Windows 10/11, DSH `^0.3.0-rc.4`. Verified on a single 2560×1440 @100% display; multi-display and mixed-DPI setups are untested. Not included: text, numbered badges, mosaic, stickers, filled shapes, per-shape move/resize/delete, or resizing a selection after drawing. The annotation UI was verified with offscreen rendering and headless interaction checks rather than live desktop automation. Source is in `overlay.cs`; rebuild instructions are above. **License:** MIT Non-Commercial License (MIT-NC) © 2026 jbheat — non-commercial use only; commercial use requires prior written permission. This is a source-available custom license, not an OSI-approved open-source license.
+A Windows-only screenshot button for the DeepSeek Harness chat composer. Click it to freeze the desktop in a separate native borderless, top-most WinForms overlay (`overlay.exe`), drag to select a region, then annotate it with **rectangle (default), ellipse, line, arrow and freehand pen** using 7 colours, 4 stroke widths, undo/redo (`Ctrl+Z` / `Ctrl+Y` or `Ctrl+Shift+Z`), clear and reselect. Press `Enter` / **Add to composer** to bake the shapes into the cropped PNG, attach it to the current draft and **copy the same annotated PNG to the Windows clipboard** (GDI bitmap + `PNG` stream, flushed so it survives the helper exiting). `Esc`, right-click or Cancel dismisses without touching the clipboard. Reselect clears the selection and shapes; clicking outside the selection keeps them. An optional **Hide DeepSeek Harness while capturing** mode first covers the screen with an exactly matching frozen frame, excludes the overlay from screen readback (`WDA_EXCLUDEFROMCAPTURE`), briefly moves Harness outside the desktop to read the background, restores it underneath, then shows the selection UI. DSH is never resized, maximized or put into full screen. Request JSON goes to the helper over stdin and the cropped PNG comes back over stdout; no temporary files, no network calls at runtime. Installation: add `github:jbheat/dsh-screenshot` in Plugins → Add plugin, or install the release tarball. Requires Windows 10/11, DSH `^0.3.0-rc.4`. Verified on a single 2560×1440 @100% display; multi-display and mixed-DPI setups are untested. Not included: text, numbered badges, mosaic, stickers, filled shapes, per-shape move/resize/delete, or resizing a selection after drawing. The annotation UI was verified with offscreen rendering and headless interaction checks rather than live desktop automation. Source is in `overlay.cs`; rebuild instructions are above. **License:** MIT + NO CLAUDE License (MITNC-1.0) © 2026 jbheat — MIT-style terms for everyone except Anthropic, PBC and its defined Excluded Parties; source-available and not OSI-approved open source. See LICENSE.
